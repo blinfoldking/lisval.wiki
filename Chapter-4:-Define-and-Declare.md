@@ -31,7 +31,7 @@ similar to declare it will automatically transform pattern `CONDITION` into `RES
 ```
 if we happens to find list as bellow
 ```
-(1 2 (sum 1 2 3 4))
+(1 2 (sum (1 2 3 4)))
 # will transform into
 (1 2 10)
 ```
