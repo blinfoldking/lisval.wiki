@@ -31,3 +31,20 @@ that expression will return:
 ```
 (1)
 ```
+
+# Reduce
+use to combine every item in a list into a pattern, defined as:
+```
+(reduce ACCUMULATOR INPUT_PATTERN RESULT_PATTERN LIST_INPUT)
+```
+where `ACCUMULATOR` is placeholder of the result,
+`INPUT_PATTERN` is item of each `LIST_INPUT`, and
+`RESULT PATTERN` is pattern use to combine `ACCUMULATOR` and `INPUT_PATTERN`  
+example:
+```
+(reduce Acc X (+ Acc X) (1 2 3 4))
+```
+that experssion will return
+```
+10
+```
