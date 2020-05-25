@@ -3,8 +3,8 @@ use to transform every item of a list into another form, it is defined as:
 ```
 (map INPUT_PATTERN RESULT_PATTERN LIST_INPUT)
 ```
-where `INPUT_PATTERN` variable is the original form of every item in `LIST_INPUT`
-`RESULT_PATTERN` is the new pattern that will be returning
+where `INPUT_PATTERN` variable is the original form of every item in `LIST_INPUT`.
+`RESULT_PATTERN` is the new pattern that will be returning,
 and `LIST_INPUT` is the list we want to transform.
 example:
 ```
@@ -20,6 +20,6 @@ use to remove items that don't follow a certain pattern, it is defined as:
 ```
 (filter INPUT_PATTERN FILTER_PATTERN LIST_INPUT)
 ```
-where `INPUT_PATTERN` is pattern of each element in `LIST_INPUT`,
+where `INPUT_PATTERN` is pattern of each element in `LIST_INPUT`.
 if `FILTER_PATTERN` return true for an item, that item will not be removed,
 and `LIST_INPUT` is the list we want to filter
