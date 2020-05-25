@@ -8,7 +8,7 @@ declare operation, defined in lisval as:
 will declare pattern that will always translate to true  
 example:
 ```
-(declare (lisval is-awesome))
+(dec (lisval is-awesome))
 ```
 by declaring `(lisval is-awesome)` everytime we see that pattern anywhere it will automatically transform into `true`.  
 ```
